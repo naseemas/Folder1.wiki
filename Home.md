@@ -3,3 +3,9 @@ Welcome to the Folder1 wiki!
 hello world this is first page
 1. 1. * * `_**# # # ## ## ## ### ### ### ###)**_`
  [google](www.google.com)
+<html>
+<head>
+</head>
+<body>
+</body>
+</html>
