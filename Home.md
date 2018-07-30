@@ -7,5 +7,6 @@ hello world this is first page
 <head>
 </head>
 <body>
+Name :<input type="text"></input>
 </body>
 </html>
