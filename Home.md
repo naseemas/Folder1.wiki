@@ -8,6 +8,6 @@ hello world this is first page
 </head>
 <body>
 Name :<input type="text"></input>
-<hr>
+//<hr>
 </body>
 </html>
