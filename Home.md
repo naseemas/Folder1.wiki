@@ -7,6 +7,7 @@ hello world this is first page
 <head>
 </head>
 <body>
+<hr>
 Name :<input type="text"></input>
 <font color="red">apple</font>
 </body>
