@@ -1,1 +1,1 @@
-# _**Technologies for a better world ! **_
+# _Technologies for a better world ! _
