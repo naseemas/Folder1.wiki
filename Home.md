@@ -1,5 +1,5 @@
 Welcome to the Folder1 wiki!
-hello world this is first page> > 
+hello world this is first page
 ***
 
 ***
